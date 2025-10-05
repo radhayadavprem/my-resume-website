@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radha Prem Yadav - Resume</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-brand">Radha P. Yadav</div>
+        <ul class="nav-links">
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <header id="contact" class="section header-section">
+            <h1 class="name-heading">RADHA PREM YADAV [cite: 1]</h1>
+            <p class="contact-info">
+                <span>+91 82771 01898 [cite: 2]</span> |
+                <a href="mailto:radhayadavprem@gmail.com">radhayadavprem@gmail.com [cite: 2]</a>
+            </p>
+        </header>
+
+        <section id="education" class="section">
+            <h2 class="section-title">EDUCATION [cite: 3]</h2>
+            <div class="card education-entry">
+                <h3>Indian Institute Of Management, Bangalore [cite: 4]</h3>
+                <p class="institution-details">Bachelor of Business Administration – Digital Business and Entrepreneurship [cite: 5] | 2024 - present [cite: 5]</p>
+            </div>
+            <div class="card education-entry">
+                <h3>BMS College Of Architecture, Visvesvaraya Technological University [cite: 6, 7]</h3>
+                <p class="institution-details">Bachelor of Architecture (B.Arch) | CGPA – 8.85 / 10 [cite: 8] | 2019 - 2024 [cite: 7]</p>
+                <ul>
+                    <li class="bullet-point">Thesis proposed a sustainable facility platform for retiring Armed Forces personnel, integrating green building principles. [cite: 9]</li>
+                    <li class="bullet-point">Played a key role in a 20+ member team for a housing design competition citation entry, implementing structured design processes and project management frameworks. [cite: 10]</li>
+                    <li class="bullet-point">Electives: Environment responsive architecture, Real-estate, Geographical information system, and more. [cite: 12]</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <h2 class="section-title">EXPERIENCE [cite: 13]</h2>
+
+            <div class="card experience-entry">
+                <h3>Junior Architect, Prakruthi Consultants [cite: 19, 20]</h3>
+                <p class="job-dates">June, 2024 – Present [cite: 21]</p>
+                <ul>
+                    <li>Developed detailed drawings (glazing, panels, curtain walls) using AutoCAD/Revit, ensuring code compliance. [cite: 22]</li>
+                    <li>Researched facade systems and materials, contributing to cost-effective, sustainable, and aesthetically driven selections. [cite: 23]</li>
+                </ul>
+            </div>
+
+            <div class="card experience-entry">
+                <h3>Architectural Intern, Thomas Associates [cite: 14, 15]</h3>
+                <p class="job-dates">Jan 2024 – April, 2024 [cite: 16]</p>
+                <ul>
+                    <li>Managed diverse building projects (500-100,000 sqm), delivering working drawings, models, and facade designs. [cite: 17]</li>
+                    <li>Contributed to large-scale commercial projects and CSR initiatives. [cite: 18]</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="achievements" class="section">
+            <h2 class="section-title">ACHIEVEMENTS [cite: 24]</h2>
+            <div class="achievements-grid">
+                <div class="achievement-item">2024: Book Publication, BIDAR – a little kwon tale. [cite: 25]</div>
+                <div class="achievement-item">2023: Finalist, Solar Decathlon, India – Net zero energy and water buildings. [cite: 26]</div>
+                <div class="achievement-item">2023: Shortlisted, Namma Parking – reimaging Church street and MG road, Bangalore. [cite: 28]</div>
+                <div class="achievement-item">2022: Citation entry, 64th Annual NASA Design Competition. [cite: 29]</div>
+                <div class="achievement-item">2022: Mentee, Lixil Mentorship Program, NASA India. [cite: 30]</div>
+            </div>
+        </section>
+
+        <section id="additional" class="section">
+            <h2 class="section-title">ADDITIONAL INFORMATION [cite: 32]</h2>
+            <div class="additional-info-card card">
+                <h3>Philanthropy & Social Impact [cite: 33]</h3>
+                <ul>
+                    <li>Initiative in educating 20+ schools on recycling (Give Paper Back Initiative). [cite: 33]</li>
+                    <li>Conducted accessibility reviews of public spaces and developed Health Awareness Campaigns for adolescents. [cite: 33, 34]</li>
+                </ul>
+                <h3>Interests & Leadership [cite: 35]</h3>
+                <ul>
+                    <li>6 years of Carnatic Veena training. [cite: 35]</li>
+                    <li>College band leadership and organized 4 events during intercollegiate fest, resulting in a 30% participation increase. [cite: 35, 36]</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

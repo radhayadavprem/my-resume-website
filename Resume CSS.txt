@@ -1,0 +1,188 @@
+/* ROOT/VARIABLES: Define a clean, professional color palette */
+:root {
+    --primary-color: #00204A; /* Dark Navy Blue */
+    --accent-color: #4CAF50; /* Muted Green/Teal for sustainability theme */
+    --text-color: #333;
+    --background-color: #F4F4F9; /* Off-White/Light Gray */
+    --card-bg: #fff;
+    --font-main: 'Poppins', sans-serif;
+    --font-heading: 'Lora', serif;
+}
+
+/* BASE STYLES: Improve readability and spacing */
+body {
+    font-family: var(--font-main);
+    color: var(--text-color);
+    background-color: var(--background-color);
+    line-height: 1.6;
+    margin: 0;
+    padding-top: 60px; /* Space for the fixed nav bar */
+}
+
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+h2.section-title {
+    font-size: 2em;
+    border-bottom: 3px solid var(--accent-color);
+    padding-bottom: 5px;
+    margin-bottom: 25px;
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+/* LAYOUT: Center and constrain the main content */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.section {
+    padding: 40px 0;
+}
+
+/* NAVIGATION BAR (DISPLAY & POSITIONING) */
+#navbar {
+    position: fixed; /* Keep the navigation bar visible */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 10px 20px;
+    z-index: 1000;
+    /* Use Flexbox for layout */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.nav-brand {
+    font-weight: 700;
+    font-size: 1.2em;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: white;
+    font-weight: 400;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+/* CARDS & SPACING: Improve scannability */
+.card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 5px solid var(--accent-color); /* Highlight the card */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+    border-radius: 4px;
+}
+
+.header-section {
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 2px solid var(--accent-color);
+    margin-bottom: 20px;
+}
+
+.name-heading {
+    font-size: 3em;
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.contact-info {
+    font-size: 1.1em;
+    margin-top: 0;
+    font-weight: 300;
+}
+
+.job-dates, .institution-details {
+    font-style: italic;
+    color: #666;
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+
+/* ACHIEVEMENT GRID (DISPLAY: GRID) */
+.achievements-grid {
+    /* Use CSS Grid for a clean, two-column layout */
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+}
+
+.achievement-item {
+    background-color: var(--card-bg);
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: transform 0.2s;
+}
+
+.achievement-item:hover {
+    transform: translateY(-3px); /* Hover effect for visual appeal */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* RESPONSIVENESS: Mobile-first adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+    
+    #navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin-top: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links li {
+        margin: 5px 10px;
+    }
+
+    .name-heading {
+        font-size: 2em;
+    }
+
+    .achievements-grid {
+        /* Switch to single column on small screens */
+        grid-template-columns: 1fr;
+    }
+}
